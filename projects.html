@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ผลงาน | กมลพร ศิลาวัชรพล</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="script.js"></script>
+</head>
+<body data-page="projects" class="font-body bg-white text-slate-800">
+  <div id="navbar"></div>
+
+  <section class="bg-brand-cream">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+      <h1 class="font-head font-bold text-4xl text-brand-navy">ผลงานและโครงงาน</h1>
+      <div class="h-1 w-20 bg-brand-red mt-2 mb-3"></div>
+      <p class="text-slate-700">รวมผลงานวิชาการและกิจกรรมสร้างสรรค์ กดที่การ์ดเพื่อดูรายละเอียด</p>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 mt-10">
+    <!-- ปุ่มกรองหมวดหมู่ -->
+    <div id="filters" class="flex flex-wrap gap-2 mb-8">
+      <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-brand-blue text-white">ทั้งหมด</button>
+      <button data-filter="academic" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-slate-100 text-slate-700">วิชาการ</button>
+      <button data-filter="creative" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-slate-100 text-slate-700">กิจกรรม/สร้างสรรค์</button>
+    </div>
+
+    <div id="grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="card rounded-2xl overflow-hidden border border-slate-200 bg-white flex flex-col" data-cat="academic"
+        data-title="ผลของการยืดเหยียดต่อความยืดหยุ่นของกล้ามเนื้อ"
+        data-desc="โครงงานวิทยาศาสตร์เปรียบเทียบความยืดหยุ่นของกล้ามเนื้อหลังต้นขาในอาสาสมัคร 30 คน ก่อนและหลังโปรแกรมยืดเหยียด 4 สัปดาห์ ใช้การวัดแบบ Sit and Reach ผลพบว่าค่าเฉลี่ยเพิ่มขึ้นอย่างมีนัยสำคัญ (ข้อมูลตัวอย่าง กรุณาแก้เป็นของจริง)">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 1: images/project1.jpg -->
+        <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=80" alt="โครงงานยืดเหยียด" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1"><span class="self-start text-xs bg-brand-blue text-white px-2 py-1 rounded">วิชาการ</span>
+          <h3 class="font-head font-semibold text-lg mt-2 text-brand-navy">ผลของการยืดเหยียดต่อความยืดหยุ่นของกล้ามเนื้อ</h3>
+          <button class="detail-btn mt-auto pt-4 text-left text-brand-red font-medium hover:underline">ดูรายละเอียด</button></div>
+      </article>
+
+      <article class="card rounded-2xl overflow-hidden border border-slate-200 bg-white flex flex-col" data-cat="academic"
+        data-title="ท่านั่งเรียนกับอาการปวดหลังในนักเรียน ม.ปลาย"
+        data-desc="แบบสำรวจนักเรียน ม.4-6 จำนวน 120 คน เกี่ยวกับท่านั่งและอาการปวดหลัง พบว่าผู้ที่นั่งนานกว่า 6 ชั่วโมงต่อวันมีอาการมากกว่า พร้อมนำเสนอคำแนะนำท่าบริหารสั้นๆ ระหว่างคาบเรียน (ข้อมูลตัวอย่าง)">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 2: images/project2.jpg -->
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="งานวิจัยปวดหลัง" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1"><span class="self-start text-xs bg-brand-blue text-white px-2 py-1 rounded">วิชาการ</span>
+          <h3 class="font-head font-semibold text-lg mt-2 text-brand-navy">ท่านั่งเรียนกับอาการปวดหลังในนักเรียน</h3>
+          <button class="detail-btn mt-auto pt-4 text-left text-brand-red font-medium hover:underline">ดูรายละเอียด</button></div>
+      </article>
+
+      <article class="card rounded-2xl overflow-hidden border border-slate-200 bg-white flex flex-col" data-cat="creative"
+        data-title="โครงการออกกำลังกายเบาๆ สำหรับผู้สูงอายุ"
+        data-desc="จัดกิจกรรมออกกำลังกายและยืดเหยียดง่ายๆ ให้ผู้สูงอายุในชุมชน เดือนละ 2 ครั้ง รวม 6 ครั้ง มีผู้เข้าร่วมเฉลี่ย 25 คน ฉันรับผิดชอบออกแบบท่า สาธิต และดูแลความปลอดภัย (ข้อมูลตัวอย่าง)">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 3: images/project3.jpg -->
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="ออกกำลังกายผู้สูงอายุ" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1"><span class="self-start text-xs bg-brand-red text-white px-2 py-1 rounded">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="font-head font-semibold text-lg mt-2 text-brand-navy">โครงการออกกำลังกายเบาๆ สำหรับผู้สูงอายุ</h3>
+          <button class="detail-btn mt-auto pt-4 text-left text-brand-red font-medium hover:underline">ดูรายละเอียด</button></div>
+      </article>
+
+      <article class="card rounded-2xl overflow-hidden border border-slate-200 bg-white flex flex-col" data-cat="creative"
+        data-title="คลิปสอนยืดเหยียดคลายเครียดก่อนสอบ"
+        data-desc="ผลิตคลิปวิดีโอสั้น 5 นาที สอนท่ายืดเหยียดสำหรับนักเรียนก่อนสอบ เผยแพร่ผ่านช่องโรงเรียน ถ่ายทำ ตัดต่อ และเขียนสคริปต์เอง มียอดรับชมกว่า 1,500 ครั้ง (ข้อมูลตัวอย่าง)">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 4: images/project4.jpg -->
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="คลิปสอนยืดเหยียด" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1"><span class="self-start text-xs bg-brand-red text-white px-2 py-1 rounded">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="font-head font-semibold text-lg mt-2 text-brand-navy">คลิปสอนยืดเหยียดคลายเครียดก่อนสอบ</h3>
+          <button class="detail-btn mt-auto pt-4 text-left text-brand-red font-medium hover:underline">ดูรายละเอียด</button></div>
+      </article>
+
+      <article class="card rounded-2xl overflow-hidden border border-slate-200 bg-white flex flex-col" data-cat="academic"
+        data-title="รายงานกายวิภาคศาสตร์ระบบกล้ามเนื้อและกระดูก"
+        data-desc="รายงานเชิงลึกเรื่องโครงสร้างกล้ามเนื้อและกระดูกของร่างกาย พร้อมภาพประกอบที่วาดเอง และตารางสรุปการทำงานของกล้ามเนื้อหลัก ได้คะแนนเต็มในรายวิชาชีววิทยา (ข้อมูลตัวอย่าง)">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 5: images/project5.jpg -->
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="รายงานกายวิภาค" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1"><span class="self-start text-xs bg-brand-blue text-white px-2 py-1 rounded">วิชาการ</span>
+          <h3 class="font-head font-semibold text-lg mt-2 text-brand-navy">รายงานกายวิภาคศาสตร์ระบบกล้ามเนื้อและกระดูก</h3>
+          <button class="detail-btn mt-auto pt-4 text-left text-brand-red font-medium hover:underline">ดูรายละเอียด</button></div>
+      </article>
+
+      <article class="card rounded-2xl overflow-hidden border border-slate-200 bg-white flex flex-col" data-cat="creative"
+        data-title="ค่ายจิตอาสาพัฒนาชุมชน"
+        data-desc="ร่วมค่ายอาสา 3 วัน 2 คืน ช่วยปรับปรุงพื้นที่ส่วนกลางและให้ความรู้เรื่องการดูแลสุขภาพเบื้องต้นแก่คนในชุมชน ฉันเป็นหัวหน้าฝ่ายกิจกรรมสุขภาพ (ข้อมูลตัวอย่าง)">
+        <!-- เปลี่ยนเป็นรูปปกผลงานที่ 6: images/project6.jpg -->
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="ค่ายจิตอาสา" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1"><span class="self-start text-xs bg-brand-red text-white px-2 py-1 rounded">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="font-head font-semibold text-lg mt-2 text-brand-navy">ค่ายจิตอาสาพัฒนาชุมชน</h3>
+          <button class="detail-btn mt-auto pt-4 text-left text-brand-red font-medium hover:underline">ดูรายละเอียด</button></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Modal ===== -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto relative">
+      <button id="modalClose" class="absolute top-3 right-3 bg-brand-red text-white w-9 h-9 rounded-full text-xl leading-none" aria-label="ปิด">&times;</button>
+      <!-- รูปใน Modal จะดึงจากรูปของการ์ดโดยอัตโนมัติ (เปลี่ยนที่การ์ดด้านบน) -->
+      <img id="modalImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+      <div class="p-6">
+        <h2 id="modalTitle" class="font-head font-bold text-2xl text-brand-navy"></h2>
+        <p id="modalDesc" class="mt-3 leading-relaxed text-slate-700"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer"></div>
+
+  <script>
+    const cards = document.querySelectorAll('.card');
+    const btns = document.querySelectorAll('.filter-btn');
+    btns.forEach(b => b.addEventListener('click', () => {
+      btns.forEach(x => x.className = 'filter-btn px-5 py-2 rounded-full text-sm font-medium bg-slate-100 text-slate-700');
+      b.className = 'filter-btn px-5 py-2 rounded-full text-sm font-medium bg-brand-blue text-white';
+      cards.forEach(c => c.classList.toggle('hidden', b.dataset.filter !== 'all' && c.dataset.cat !== b.dataset.filter));
+    }));
+
+    const modal = document.getElementById('modal');
+    const closeModal = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); };
+    cards.forEach(c => c.querySelector('.detail-btn').addEventListener('click', () => {
+      const img = c.querySelector('img');
+      document.getElementById('modalImg').src = img.src.replace('w=800', 'w=1400');
+      document.getElementById('modalImg').alt = img.alt;
+      document.getElementById('modalTitle').textContent = c.dataset.title;
+      document.getElementById('modalDesc').textContent = c.dataset.desc;
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+    }));
+    document.getElementById('modalClose').onclick = closeModal;
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+</body>
+</html>
